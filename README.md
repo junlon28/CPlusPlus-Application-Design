@@ -30,3 +30,13 @@ For my Student Record Management System, I added a performance report that calcu
 If my application expanded to thousands of students, C++ would be useful for processing records efficiently, performing calculations, and supporting AI-powered student performance analysis.
 
 **Source:** https://www.tensorflow.org/api_docs/
+
+Modules 11 and 13: Inventory Management System
+This C++ application helps small businesses manage product IDs, names, quantities and prices. Users can add, view, search, update and delete products, and generate an inventory report. Records are saved to inventory.txt and loaded on startup.
+Course topics used
+- Modules 2–4: data types, strings, menu control flow, functions and arrays.
+- Modules 5–6: functions, pointers and classes.
+- Module 7: sorted records and binary search by ID.
+- Module 8: input validation for IDs, names, quantities, prices and menu options. Invalid entries display an error and allow a retry.
+- Module 12: a single-pass inventory report calculates total value and counts low-stock products in O(n) time.
+- File I/O: ifstream and ofstream preserve records between runs.
