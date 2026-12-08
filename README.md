@@ -40,3 +40,27 @@ Course topics used
 - Module 8: input validation for IDs, names, quantities, prices and menu options. Invalid entries display an error and allow a retry.
 - Module 12: a single-pass inventory report calculates total value and counts low-stock products in O(n) time.
 - File I/O: ifstream and ofstream preserve records between runs.
+
+## Module 10 – Future of My Application
+
+### Future of My Inventory Management System
+
+Five years from now, I envision my Inventory Management System becoming more advanced through the integration of artificial intelligence. AI could help automate repetitive tasks, improve efficiency, and reduce human errors.
+
+### Three Tasks AI Could Automate
+
+1. **Inventory Tracking:** AI could automatically monitor inventory levels and notify users when products are running low.
+
+2. **Demand Prediction:** AI could analyze previous sales and inventory records to predict which products will be needed in the future.
+
+3. **Error Detection:** AI could identify duplicate records, incorrect quantities, and other inconsistencies within the inventory system.
+
+### Two Tasks Human Developers Should Remain Responsible For
+
+1. **Security and Data Privacy:** Human developers should remain responsible for protecting sensitive information, managing user permissions, and ensuring that the application is secure.
+
+2. **Application Design and Decision-Making:** Human developers should determine how the application functions, implement new features, and make final decisions regarding changes to the system.
+
+### Conclusion
+
+Integrating AI into my Inventory Management System could make the application more efficient, accurate, and easier to use. However, human developers should remain responsible for important decisions involving security, functionality, and reliability. Combining AI automation with human oversight would help create a more dependable application.
